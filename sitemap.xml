@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://dalivebeats.com/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/hero-red.jpg</image:loc>
+      <image:caption>Oni Abiodun Ebenezer — Nigerian keyboardist and music producer</image:caption>
+      <image:title>Oni Abiodun Ebenezer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/portrait-pink.jpg</image:loc>
+      <image:caption>Portrait of Oni Abiodun Ebenezer in red shirt</image:caption>
+      <image:title>Oni Abiodun Ebenezer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/keyboard-yellow.jpg</image:loc>
+      <image:caption>Oni Abiodun Ebenezer at his Akai MPK mini keyboard</image:caption>
+      <image:title>Oni Abiodun Ebenezer — Music Producer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/smiling-red.jpg</image:loc>
+      <image:caption>Oni Abiodun Ebenezer — Nigerian keyboardist and music producer</image:caption>
+      <image:title>Oni Abiodun Ebenezer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/akai-yellow.jpg</image:loc>
+      <image:caption>Oni Abiodun Ebenezer holding two Akai MPK mini keyboards</image:caption>
+      <image:title>Oni Abiodun Ebenezer — Music Producer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/cover-pain.jpg</image:loc>
+      <image:caption>Pain — Haladin, Mohbad &amp; Olatop (produced by Oni Abiodun Ebenezer)</image:caption>
+      <image:title>Pain — Oni Abiodun Ebenezer production</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/cover-big-wave.jpg</image:loc>
+      <image:caption>Big Wave — Gb Flex Camaro (produced by Oni Abiodun Ebenezer)</image:caption>
+      <image:title>Big Wave — Oni Abiodun Ebenezer production</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/cover-fuchor-me.jpg</image:loc>
+      <image:caption>Fuchor Me — Smile T &amp; Oluwadollarz (produced by Oni Abiodun Ebenezer)</image:caption>
+      <image:title>Fuchor Me — Oni Abiodun Ebenezer production</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/cover-me-and-you.jpg</image:loc>
+      <image:caption>Me &amp; You — Dammie Fire Ft Barry Jhay (produced by Oni Abiodun Ebenezer)</image:caption>
+      <image:title>Me &amp; You — Oni Abiodun Ebenezer production</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dalivebeats.com/images/portfolio/cover-hallelujah.jpg</image:loc>
+      <image:caption>Hallelujah — Dammie Fire Ft Bhadboi OML (produced by Oni Abiodun Ebenezer)</image:caption>
+      <image:title>Hallelujah — Oni Abiodun Ebenezer production</image:title>
+    </image:image>
+  </url>
+</urlset>

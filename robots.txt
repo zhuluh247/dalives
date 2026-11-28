@@ -1,0 +1,6 @@
+# Allow all crawlers full access
+User-agent: *
+Allow: /
+
+# Tell Google where the sitemap is
+Sitemap: https://dalivebeats.com/sitemap.xml
